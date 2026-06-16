@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Astro App</title>
+
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div>
+      <h1 style="text-align: center; margin-top: 20px">Astrology App</h1>
+    </div>
+
+    <div class="container">
+      <div class="form-container">
+        <h2>Fill the details</h2>
+
+        <form id="mainform">
+          <label for=""> First Name</label>
+          <input type="text" placeholder="First Name" id="firstname" />
+
+          <label for="">Surname</label>
+          <input type="text" placeholder="Surname" id="surname" />
+
+          <label for="">Date of birth</label>
+          <input type="number" id="date" min="1" max="31" />
+
+          <label for="">month of birth</label>
+          <input type="number" placeholder="" id="month" min="1" max="12" />
+
+          <label for="">Year of birth</label>
+          <input
+            type="number"
+            placeholder="Enter Password"
+            id="year"
+            min="2000"
+            max="2025"
+          />
+
+          <button type="submit">Submit</button>
+        </form>
+        <div id="result"></div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
